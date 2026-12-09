@@ -1,20 +1,20 @@
 {
-  "name": "handy_archives",
-  "package": "handy-archives",
-  "version": "1.0.0",
-  "title": "مكتبة handy_archives — مكتبة handy_archives للغة APL للغة APL",
-  "description": "مكتبة handy_archives للغة APL. كلمات عربية للغة APL تلف حزمة handy_archives.",
-  "entry": "handy_archives_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "handy-archives"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "handy_archives"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-handy_archives"
+ "name": "handy_archives",
+ "package": "handy-archives",
+ "version": "1.0.0",
+ "title": "مكتبة handy_archives للغة APL",
+ "description": "مكتبة handy_archives للغة APL. كلمات عربية للغة APL تلف حزمة handy_archives.",
+ "entry": "handy_archives_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "handy-archives"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "handy_archives"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-handy_archives"
 }
